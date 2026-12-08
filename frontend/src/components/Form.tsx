@@ -1,4 +1,3 @@
-{/ pr /}
 import {
   useId,
   useEffect,
